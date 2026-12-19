@@ -130,6 +130,6 @@ MIT: see `LICENSE`. Free for personal and commercial use. No attribution require
 
 ## Built by
 
-[the okaybabe studio](https://okaybabe.com), the design studio that ships end-to-end.
+[okaybabe](https://okaybabe.com): Be the business customers choose first.
 
 Companion to **[okaybabe-gradient-pack](https://github.com/Okay-Babe/okaybabe-gradient-pack)**: 41 hand-authored gradients + 10 procedural texture filters. Same MIT license, same brand canon.
